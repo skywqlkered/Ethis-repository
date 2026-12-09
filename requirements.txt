@@ -22,3 +22,7 @@ python-dotenv  # <-- NEW
 # Utilities
 cachetools
 psutil
+
+
+#Agenda
+gcsa
