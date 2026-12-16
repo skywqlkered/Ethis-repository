@@ -23,3 +23,5 @@ python-dotenv  # <-- NEW
 cachetools
 psutil
 paramiko
+
+emoji
